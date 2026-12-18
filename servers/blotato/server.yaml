@@ -1,0 +1,25 @@
+name: blotato
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - social-media
+    - scheduling
+    - analytics
+    - remote
+about:
+  title: Blotato
+  description: Schedule social media posts, set up comment-to-DM automations, create AI images and videos, and track analytics
+  icon: https://database.blotato.io/storage/v1/object/public/public_media/blotato-logo.svg
+remote:
+  transport_type: streamable-http
+  url: https://mcp.blotato.com/mcp
+  headers:
+    x-blotato-client: docker
+oauth:
+  - provider: blotato
+    secret: blotato.personal_access_token
+    env: BLOTATO_PERSONAL_ACCESS_TOKEN
